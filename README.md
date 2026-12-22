@@ -162,7 +162,13 @@ The frontend build passes. `npm run lint` currently reports existing issues (unu
 
 SmartFind was developed by a team of four students at USTHB (Université des Sciences et de la Technologie Houari Boumediene, Algiers).
 
-<!-- TEAM-CREDITS: names and GitHub profiles to be confirmed before publishing -->
+| Member | Role |
+|---|---|
+| [Megamez Abderrahmane](https://github.com/abdou9amsos) | Backend and search |
+
+<!-- TEAM-CREDITS: other names and GitHub profiles to be confirmed before publishing -->
+
+This repository is a fork of [IDRIHOUSSAM777/SMARTFIND](https://github.com/IDRIHOUSSAM777/SMARTFIND).
 
 ## License
 
